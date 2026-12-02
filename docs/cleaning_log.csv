@@ -1,0 +1,10 @@
+rule,rows_removed,pct_of_raw
+raw rows loaded,563777,0.0
+exact duplicate rows,0,0.0
+cancelled flights,819,0.14527020435384913
+diverted flights (route no longer matches schedule),545,0.09666942780567495
+missing or blank tail number,0,0.0
+missing delay or scheduled time,0,0.0
+airport without a known time zone,268,0.04753652596682731
+unconvertible local time (ambiguous DST hour),24,0.00425700232538752
+rows kept,562121,99.70626683954826

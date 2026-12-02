@@ -1,0 +1,7 @@
+data/raw/*
+data/clean/*
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+.ipynb_checkpoints/
+__pycache__/
+tests/ground_truth_*.csv
